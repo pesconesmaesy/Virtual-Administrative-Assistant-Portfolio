@@ -153,6 +153,7 @@ header {
 
 .hero-content {
     max-width: 650px;
+    text-align: justify;
 }
 
 .eyebrow {
