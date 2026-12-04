@@ -908,3 +908,202 @@ header {
         animation: none;
     }
 }
+
+/* =====================================
+   14. IMPROVED RESPONSIVE DESIGN
+===================================== */
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .hero {
+        padding: 70px 5%;
+        gap: 30px;
+    }
+
+    .hero-content {
+        max-width: 60%;
+    }
+
+    .hero h1 {
+        font-size: clamp(30px, 4.5vw, 42px);
+    }
+
+    .hero-card {
+        max-width: 280px;
+    }
+
+    .services-grid,
+    .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section {
+        padding: 65px 5%;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 650px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        padding: 15px 16px;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        padding: 65px 22px;
+        gap: 35px;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 7vw, 38px);
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 290px;
+    }
+
+    .section {
+        padding: 55px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(25px, 6vw, 32px);
+    }
+
+    .about-content {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .services-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-card {
+        padding: 26px 22px;
+    }
+
+    .service-card h3 {
+        font-size: 22px;
+    }
+
+    .service-card p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .experience-card {
+        padding: 26px 20px;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .contact-buttons a {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    .contact-section > p:not(.eyebrow) {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .footer {
+        padding: 22px 16px;
+    }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
+    .navbar {
+        padding: 12px;
+    }
+
+    .nav-links {
+        gap: 9px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 50px 16px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero-buttons a {
+        padding: 12px 18px;
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 45px 16px;
+    }
+
+    .contact-buttons a {
+        max-width: 100%;
+    }
+
+    .tool-item {
+        min-width: 95px;
+    }
+}
